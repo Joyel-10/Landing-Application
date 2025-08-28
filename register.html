@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+   <!--font awesome  -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <header
+        style="height:300px ; width:100% ; background-image: url('https://media.licdn.com/dms/image/v2/C4D12AQGEPxmac25mZQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1619077209168?e=2147483647&v=beta&t=z1X-K285VqQfUmWQFM749vz-ax5C_GcMdjc83_bbm80');">
+        <nav class="navbar bg-body-transparent p-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <h3 class="text-light">
+                        <i class="fa-solid fa-house me-3"></i>
+                        Landing page
+                    </h3>
+
+                </a>
+            </div>
+        </nav>
+
+    </header>
+    <div class="p-3">
+        <h2>Welcome to our <span class="text-primary">website</span></h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae, nihil nesciunt maiores veniam, suscipit
+            assumenda officiis, magnam eveniet aliquam odio animi blanditiis expedita. Quia ad assumenda voluptas
+            repellat reprehenderit quas quasi ratione nulla, tempora illo sunt, ea consequatur dolor ipsum deleniti
+            voluptates rem sed harum facere dicta, optio minima dolorum doloremque totam. Earum, impedit ex molestias
+            pariatur iusto, eius dicta doloremque ut dignissimos officiis id sunt nam asperiores nemo beatae modi
+            voluptatem ipsum neque aliquam! Labore natus reprehenderit, enim quidem fugit delectus error dolores debitis
+            incidunt voluptas necessitatibus? Cumque aliquam hic omnis tempora aliquid praesentium velit necessitatibus
+            voluptatum quo labore, blanditiis maiores a accusamus, doloremque impedit doloribus rem temporibus
+            consequatur saepe reiciendis dolorum harum? Voluptatem saepe magni debitis. Doloremque corrupti ad
+            praesentium ipsa illum soluta sunt exercitationem ullam, sapiente est nesciunt nisi facere! Voluptatem
+            consequatur expedita eius, impedit voluptate est molestias unde doloribus corporis iste laudantium beatae
+            tempora nulla facilis? Quod omnis impedit fuga vero voluptatem asperiores voluptatum aperiam. Eos fugiat
+            impedit alias assumenda accusamus minima amet dicta ab dolore dignissimos. Sint est ab illo hic corrupti
+            eaque dolorem asperiores porro? Sit id praesentium voluptatum perspiciatis natus atque porro laboriosam
+            quos. Quibusdam error fugit numquam reprehenderit ducimus sed. Quia fugit, iure perspiciatis, eos quas
+            repellat minima architecto est distinctio quos ullam! Veniam delectus hic accusamus pariatur voluptate porro
+            dolores atque omnis ducimus iusto reprehenderit qui, necessitatibus dolorum. Expedita sint iste hic
+            repellendus non officiis ipsam eum pariatur fugit perferendis, sequi dolor suscipit, dolorum aliquam
+            recusandae eius atque, nihil doloribus error deserunt minus ut in! Officia, eos assumenda placeat doloribus
+            ratione corporis mollitia libero, ducimus omnis, dignissimos sed necessitatibus fugiat? Modi corporis ut
+            aspernatur labore beatae consectetur, animi impedit deleniti dolorum nam tenetur velit, aperiam repellendus
+            quibusdam debitis a ab facilis maxime veritatis obcaecati blanditiis eos expedita temporibus laborum. Eaque,
+            at!</p>
+
+    </div>
+    <div class="container">
+        <div class="row d-flex justify-content-center align-items-center">
+            <div class="col-md-6">
+                <img src="https://static.vecteezy.com/system/resources/previews/023/261/974/original/free-login-concept-illustration-free-vector.jpg"
+                    alt="no image" class="w-100 ">
+            </div>
+            <div class="col-md-6 px-3">
+                <form class="p-5 shadow rounded ms-md-4" style="background-image: linear-gradient(to right , white
+                ,rgb(83, 83, 169));">
+                    <h4 class="text-light text-center mb-4">Register</h4>
+                    <div class="mb-3">
+                        <input type="text" placeholder="username" class="form-control" id="regUser">
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" placeholder="password" class="form-control" id="regPswd">
+
+                    </div>
+                    <div class="mb-3">
+                        <button type="button" onclick="obj.register()" class="btn btn-primary w-100">Register</button>
+                    </div>
+                    <p>Are you a Already a User?<a href="./login.html">Register</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+<script src="./logic.js"></script>
+
+</html>

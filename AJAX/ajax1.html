@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list</title>
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+</head>
+
+<body>
+    <h1 class="text-center text-success mt-5">To do List</h1>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3"></div>
+            <div class="col-md-6">
+                <table class="table table-bordered w-100 mt-5">
+                    <thead>
+                        <tr>
+                            <th class="p-3 bg-success">userId</th>
+                            <th class="p-3 bg-success">id</th>
+                            <th class="p-3 bg-success">title</th>
+                            <th class="p-3 bg-success">completed</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="result" class="text-center">
+
+                    </tbody>
+
+
+                </table>
+            </div>
+            <div class="col-md-3"></div>
+        </div>
+    </div>
+</body>
+
+<script>
+
+    // create an instance of the class
+
+    const obj = new XMLHttpRequest()
+
+    // call the open method
+    obj.open("get", "https://jsonplaceholder.typicode.com/todos")
+
+    // send request
+    xhr.send()
+
+    console.log(xhr.readyState); // property inside the class
+
+    obj.onreadystatechange = () => {
+        console.log(obj.readyState);
+        if (obj.readyState == 4) {
+            if (obj.status >= 200 && obj.status < 299) {
+                console.log('Response Received');
+
+                const allTodos = JSON.parse(obj.responseText)
+                console.log(allTodos);
+
+                allTodos.forEach((item) => {
+                    result.innerHTML += `
+
+                   
+                     <td class="p-3">${item.userId}</td>
+                    <td class="p-3">${item.id}</td>
+                    <td class="p-3">${item.title}</td>
+                    <td class="p-3">${item.completed}</td>`
+
+
+                })
+
+            } else {
+                console.log('No Response');
+
+            }
+        } else {
+            console.log('No Response');
+        }
+    }
+</script>
+
+</html>
